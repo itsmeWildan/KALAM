@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kalam.API/Kalam.API.csproj" />
+    <Project Path="src/Kalam.Application/Kalam.Application.csproj" />
+    <Project Path="src/Kalam.Domain/Kalam.Domain.csproj" />
+    <Project Path="src/Kalam.Infrastructure/Kalam.Infrastructure.csproj" />
+  </Folder>
+</Solution>

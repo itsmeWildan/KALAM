@@ -1,0 +1,31 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.swp
+*~
+
+## Secrets — JANGAN pernah commit!
+appsettings.Production.json
+appsettings.Development.json
+**/secrets.json
+**/.env
+.env
+
+## Frontend
+frontend/kalam-web/node_modules/
+frontend/kalam-web/dist/
+frontend/kalam-web/.next/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
+logs/
+
+## EF Core Migrations (commit these!)
+# src/**/Migrations/ — intentionally NOT ignored

@@ -1,0 +1,26 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Database=kalam_dev;Username=postgres;Password=postgres",
+    "Redis": ""
+  },
+  "Frontend": {
+    "Url": "http://localhost:5173"
+  },
+  "Groq": {
+    "ApiKey": "YOUR_GROQ_API_KEY",
+    "Model": "llama-3.3-70b-versatile"
+  },
+  "Gemini": {
+    "ApiKey": "YOUR_GEMINI_API_KEY",
+    "Model": "gemini-2.0-flash"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning",
+      "Microsoft.EntityFrameworkCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+
